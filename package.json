@@ -1,0 +1,11 @@
+{
+  "name": "pre-grado-unheval",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24.0.0"},
+  "scripts": {
+    "build": "node backend/build.mjs",
+    "start": "node backend/build.mjs && node backend/local-server.mjs"
+  }
+}
