@@ -80,3 +80,7 @@ El historial muestra el destinatario, expediente y texto del correo con estado
 **Simulada**. El backend usa una plantilla y registra como máximo una alerta por
 expediente y jurado. No se envían correos ni WhatsApp. Los expedientes que ya
 estaban en esa etapa antes de instalar la función no generan avisos retroactivos.
+
+## Documentación
+
+[Descargar manual de usuario - Pregrado UNHEVAL](documentacion/Manual_de_Usuario.docx)
