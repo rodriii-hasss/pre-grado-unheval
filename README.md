@@ -84,3 +84,47 @@ estaban en esa etapa antes de instalar la función no generan avisos retroactivo
 ## Documentación
 
 [Descargar manual de usuario - Pregrado UNHEVAL](documentacion/Manual_de_Usuario.docx)
+
+
+## 📚 Documentación del proyecto
+
+Sistema de Gestión de Tesis de Pregrado UNHEVAL  
+Facultad de Psicología  
+Universidad Nacional Hermilio Valdizán
+
+La documentación permite comprender, utilizar, instalar,
+administrar y mantener el sistema informático.
+
+| N.º | Entregable | Descripción | Archivo |
+|---|---|---|---|
+| 01 | Manual de usuario | Guía de uso de los módulos y funciones del sistema. | [Descargar Word](documentacion/Manual-de-usuario-Pre-Grado-UNHEVAL-con-indice.docx) |
+| 02 | Manual de administrador | Gestión de usuarios, roles, permisos y mantenimiento. | [Descargar Word](documentacion/Manual-de-administrador-Pregrado-UNHEVAL.docx) |
+| 03 | Manual de configuración e instalación | Requisitos, instalación y ejecución del sistema. | [Descargar Word](documentacion/Manual-de-configuracion-e-instalacion-Pregrado-UNHEVAL.docx) |
+| 04 | Código fuente | Archivos del frontend, backend y base de datos. | [Descargar ZIP](https://github.com/rodriii-hasss/pre-grado-unheval/archive/refs/heads/main.zip) |
+| 05 | Diccionario de datos | Descripción de tablas, campos y relaciones. | [Descargar Word](documentacion/Diccionario-de-datos-Pregrado-UNHEVAL-Ampliado.docx) · [Descargar Excel](Documentacion/Diccionario-de-datos-Pregrado-UNHEVAL-Ampliado.xlsx) |
+| 06 | Script de base de datos | Código SQL para crear la estructura de la base de datos. | [Descargar Word](documentacion/Script-de-base-de-datos-Pregrado-UNHEVAL.docx) · [Descargar SQL](base-de-datos/script_base_de_datos.sql) |
+
+## 👨‍💻 Desarrollador del proyecto
+
+- **Nombre:** BEJARANO ASCA DANIEL RODRIGO
+- **Institución:** SENATI Huánuco
+- **Centro de prácticas:** UNHEVAL
+- **Facultad:** Psicología
+- **Área:** Pregrado
+- **Periodo de prácticas:** 17/08/2026 al 05/12/2026
+
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- SQLite
+- Git y GitHub
+- Visual Studio Code
+
+---
+
+Proyecto de desarrollo informático para la gestión
+académica de tesis de Pregrado de la Facultad de
+Psicología de la UNHEVAL.
